@@ -1,0 +1,6 @@
+messages:
+  prefix: '&8[&6刷怪笼保护&8] &r'
+  blocked: '&c禁止使用刷怪蛋修改刷怪笼！'
+  reloaded: '&a语言配置已重新加载。'
+  no-permission: '&c你没有执行此命令的权限。'
+  usage: '&e用法：/preventspawnegg reload'

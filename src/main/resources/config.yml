@@ -1,0 +1,8 @@
+settings:
+  # 是否开启刷怪笼保护。
+  enabled: true
+  # 是否允许拥有绕过权限的玩家使用刷怪蛋修改刷怪笼。
+  # true = 开启，false = 关闭。
+  bypass-enabled: true
+  # 绕过权限节点。
+  bypass-permission: preventspawnegg.bypass

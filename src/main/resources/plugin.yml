@@ -1,0 +1,22 @@
+name: ALProtection
+version: '${project.version}'
+main: com.example.preventspawnegg.PreventSpawnerEggPlugin
+api-version: '1.21'
+folia-supported: true
+author: Allen_Linong
+description: Prevents players from changing spawners with spawn eggs.
+
+commands:
+  preventspawnegg:
+    description: Manages PreventSpawnerEgg.
+    usage: /preventspawnegg reload
+    aliases: [pse]
+    permission: preventspawnegg.admin
+
+permissions:
+  preventspawnegg.admin:
+    description: Allows reloading the plugin language configuration.
+    default: op
+  preventspawnegg.bypass:
+    description: Allows using spawn eggs on spawners.
+    default: op
